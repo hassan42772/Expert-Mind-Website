@@ -1,0 +1,147 @@
+.footer {
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(18px);
+  color: #cbd5e1;
+
+  padding: 60px 20px 20px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+/* Brand */
+.brand h2 {
+  color: white;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  background: linear-gradient(180deg, #6366f1, #8b5cf6, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.brand p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #94a3b8;
+}
+
+/* Links */
+.links h3,
+.social h3 {
+  color: white;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.links a {
+  display: block;
+  text-decoration: none;
+  color: #94a3b8;
+
+  margin: 8px 0;
+
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.links a:hover {
+  color: white;
+  transform: translateX(6px);
+}
+
+/* Social Icons */
+.icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icons a {
+  color: #cbd5e1;
+  font-size: 1.3rem;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  transition: all 0.3s ease;
+}
+
+.icons a:hover {
+  transform: translateY(-5px) scale(1.1);
+  color: white;
+
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+}
+
+/* Bottom */
+.bottom {
+  margin-top: 40px;
+  text-align: center;
+
+  padding-top: 20px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* Animation */
+.footer {
+  animation: fadeUp 0.8s ease-in-out;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .brand p {
+    max-width: 90%;
+    margin: auto;
+  }
+
+  .links a {
+    margin: 6px 0;
+  }
+
+  .icons {
+    justify-content: center;
+  }
+
+  .bottom {
+    font-size: 0.8rem;
+    padding-top: 15px;
+  }
+}

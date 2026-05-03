@@ -1,0 +1,119 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 80px 20px;
+
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+}
+
+.form {
+  width: 100%;
+  max-width: 900px;
+
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(18px);
+
+  padding: 30px;
+  border-radius: 16px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.form h2 {
+ font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+
+  background: rgba(15, 23, 42, 0.6);
+  color: white;
+
+  outline: none;
+}
+input[type="file"] {
+  padding: 10px;
+  background: rgba(15, 23, 42, 0.6);
+  border-radius: 10px;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+textarea {
+  margin-top: 15px;
+  resize: none;
+}
+
+/* BUTTON */
+button {
+  margin-top: 20px;
+  width: 100%;
+
+  padding: 12px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+.successMsg {
+  background: #16a34a;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  animation: fadeIn 0.3s ease;
+}
+
+.errorMsg {
+  background: #dc2626;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  animation: fadeIn 0.3s ease;
+}

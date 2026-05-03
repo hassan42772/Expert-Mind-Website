@@ -1,0 +1,181 @@
+/* ABOUT SECTION */
+.about {
+  width: 100%;
+  min-height: 100vh;
+
+  padding: 90px 20px;
+
+  background: radial-gradient(circle at top, #0f172a, #020617);
+
+  color: white;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+
+  margin-bottom: 70px;
+}
+
+.header h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+}
+
+.header h1 span {
+  background: linear-gradient(90deg, #6366f1, #8b5cf6, #06b6d4);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.header p {
+  margin-top: 15px;
+
+  color: #94a3b8;
+
+  max-width: 700px;
+  margin-inline: auto;
+
+  line-height: 1.8;
+}
+
+/* MAIN CONTAINER */
+.container {
+  width: 92%;
+  max-width: 1200px;
+
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 50px;
+}
+
+/* LEFT CONTENT */
+.content {
+  flex: 1;
+}
+
+.content h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.content p {
+  color: #94a3b8;
+
+  line-height: 1.8;
+
+  margin-bottom: 15px;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  gap: 25px;
+
+  margin-top: 30px;
+}
+
+.stats div {
+  text-align: center;
+}
+
+.stats h3 {
+  font-size: 1.6rem;
+}
+
+.stats p {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+/* CEO CARD */
+.ceoCard {
+  flex: 1;
+
+  text-align: center;
+
+  padding: 35px;
+
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(15px);
+
+  transition: 0.4s ease;
+
+  animation: float 5s ease-in-out infinite;
+}
+
+.ceoCard:hover {
+  transform: translateY(-10px);
+}
+
+/* IMAGE */
+.ceoImage img {
+  width: 240px;
+  height: 240px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 3px solid rgba(99, 102, 241, 0.6);
+
+  margin-bottom: 15px;
+}
+
+.ceoCard h3 {
+  font-size: 1.5rem;
+}
+
+.ceoCard span {
+  color: #8b5cf6;
+  font-size: 0.95rem;
+}
+
+.ceoCard p {
+  margin-top: 15px;
+
+  color: #cbd5e1;
+
+  line-height: 1.7;
+}
+
+/* ANIMATION */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .stats {
+    justify-content: center;
+  }
+
+  .header h1 {
+    font-size: 2.3rem;
+  }
+}

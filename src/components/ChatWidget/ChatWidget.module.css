@@ -1,0 +1,64 @@
+.wrapper {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  z-index: 9999;
+}
+
+/* common button style */
+.wrapper a {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: white;
+  font-size: 1.4rem;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+  transition: 0.3s ease;
+
+  animation: popIn 0.5s ease;
+}
+
+/* WhatsApp */
+.whatsapp {
+  background: #25D366;
+}
+
+.whatsapp:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.5);
+}
+
+/* Call */
+.call {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+.call:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.5);
+}
+
+/* animation */
+@keyframes popIn {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

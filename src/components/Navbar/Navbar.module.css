@@ -1,0 +1,315 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: rgba(15, 23, 42, 0.053);
+  backdrop-filter: blur(18px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  
+  
+  
+  transition: transform 0.3s ease-in-out;
+}
+.showNavbar {
+  transform: translateY(0);
+}
+
+.hideNavbar {
+  transform: translateY(-100%);
+}
+
+.container {
+  width: 92%;
+  max-width: 1350px;
+  height: 85px;
+
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  text-decoration: none;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+
+  box-shadow: 0 4px 18px rgba(99, 102, 241, 0.4);
+}
+
+.logoText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logoText span:first-child {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.logoText span:last-child {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #94a3b8;
+  letter-spacing: 1px;
+}
+
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+
+  list-style: none;
+}
+
+.navLink {
+  position: relative;
+
+  text-decoration: none;
+
+  color: #cbd5e1;
+
+  font-size: 0.96rem;
+  font-weight: 500;
+
+  transition: all 0.3s ease;
+}
+
+.navLink:hover {
+  color: #ffffff;
+}
+
+
+.navLink::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+
+  width: 0%;
+  height: 2.5px;
+
+  border-radius: 50px;
+
+  background: linear-gradient(
+    90deg,
+    #6366f1,
+    #8b5cf6,
+    #06b6d4
+  );
+
+  transition: width 0.35s ease;
+}
+
+.navLink:hover::after,
+.active::after {
+  width: 100%;
+}
+
+.active {
+  color: #ffffff;
+}
+
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 12px 22px;
+
+  border-radius: 14px;
+
+  text-decoration: none;
+
+  font-size: 0.92rem;
+  font-weight: 600;
+
+  transition: all 0.35s ease;
+}
+
+
+.primaryBtn {
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #6366f1,
+    #8b5cf6
+  );
+
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.35);
+}
+
+.primaryBtn:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 12px 28px rgba(99, 102, 241, 0.5);
+}
+
+
+.secondaryBtn {
+  color: #ffffff;
+
+  border: 1px solid rgba(255, 255, 255, 0.14);
+
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.secondaryBtn:hover {
+  background: rgba(255, 255, 255, 0.12);
+
+  transform: translateY(-2px);
+}
+
+
+.menuBtn {
+  width: 58px;
+  display: none;
+  
+  background: transparent;
+  border: none;
+
+  color: white;
+
+  font-size: 1.8rem;
+  margin-left: 20px;
+  
+  cursor: pointer;
+  padding-bottom: 30px;
+  
+  transition: 0.3s ease;
+}
+
+.menuBtn:hover {
+  color: #8b5cf6;
+}
+
+
+.mobileMenu {
+  display: none;
+}
+
+
+@media (max-width: 900px) {
+  .navLinks,
+  .buttons {
+    display: none;
+  }
+
+  .menuBtn {
+    display: block;
+  }
+
+  .mobileMenu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 30px;
+
+    background: rgba(15, 23, 42, 0.98);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+    overflow: hidden;
+
+    max-height: 0;
+    opacity: 0;
+
+    transition: all 0.4s ease;
+  }
+
+  .showMenu {
+    max-height: 600px;
+    opacity: 1;
+  }
+
+  .mobileLink {
+    text-decoration: none;
+  
+    color: #cbd5e1;
+    text-align: center;
+
+    font-size: 1rem;
+    font-weight: 500;
+
+    transition: 0.3s ease;
+  }
+
+  .mobileLink:hover {
+    color: white;
+    padding-left: 6px;
+  }
+
+  .mobileBtn,
+  .mobileBtnOutline {
+    text-align: center;
+
+    padding: 13px;
+
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: 0.3s ease;
+  }
+
+  .mobileBtn {
+    color: white;
+
+    background: linear-gradient(
+      135deg,
+      #6366f1,
+      #8b5cf6
+    );
+  }
+
+  .mobileBtn:hover {
+    transform: translateY(-2px);
+  }
+
+  .mobileBtnOutline {
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .mobileBtnOutline:hover {
+    background: rgba(255, 255, 255, 0.12);
+  }
+}
